@@ -1,0 +1,21 @@
+[package]
+name = "shootinginteractions"
+version = "2.7.0"
+edition = "2021"
+authors = ["TryPr0x"]
+description = "Shoot at buttons, lockers and grenades to use them"
+license = "GPL-3.0-only"
+repository = "https://github.com/rustsl-labs/shootinginteractions-rustsl"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sl-plugin = { git = "https://github.com/rustsl-labs/rust-sl", tag = "v1.4.0" }
+fastrand = "2"
+# For the derives of the config.
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+postcard = { version = "1", default-features = false, features = ["use-std"] }

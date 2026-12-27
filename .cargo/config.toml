@@ -1,0 +1,4 @@
+# Without this the library only loads where the Visual C++ Redistributable is installed, and a
+# fresh Windows Server does not have it.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
